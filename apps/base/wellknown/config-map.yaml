@@ -3,6 +3,7 @@ kind: ConfigMap
 metadata:
   name: microsoft-identity-config
   namespace: harrytang-prod
+data:
   microsoft-identity-association.json: |
     {
       "associatedApplications": [

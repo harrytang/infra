@@ -1,6 +1,8 @@
 apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
 resources:
+  # wellknown (backend of the web-https /.well-known route in ../base/web)
+  - ../base/wellknown
   # Headless
   - ../base/headless
   - ./headless/sealed-secret.yaml
